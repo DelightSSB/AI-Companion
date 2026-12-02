@@ -1,8 +1,8 @@
-# 💬 AI Companion Chat App (Work In Progress)
+# AI Companion Chat App (Work In Progress)
 
 This is a full-stack AI companion web application where users can create personalized chatbot "companions" with custom names, personalities, and profile pictures. Built with **vanilla HTML/CSS/JS** and a **Node.js + Express + MongoDB** backend, it integrates the **OpenAI API** to generate conversational responses.
 
-> ⚠️ This project is under active development and is currently incomplete. Future features include persistent chat history, authentication, and enhanced AI customization.
+> This project is under active development and is currently incomplete. Future features include persistent chat history, authentication, and enhanced AI customization.
 
 ---
 
